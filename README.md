@@ -53,21 +53,7 @@ The application is deployed on AWS EC2 and is publicly accessible:
 
 ## ARCHITECTURE DIAGRAM 
 
-User Query
-   ↓
-Flask Web Application
-   ↓
-Embedding Model
-   ↓
-Pinecone Vector Database
-   ↓
-Top-K Relevant Chunks
-   ↓
-Prompt + Context Injection
-   ↓
-Local Hugging Face LLM
-   ↓
-Final Medical Answer
+User Query --> Flask Web Application --> Embedding Model --> Pinecone Vector Database --> Top-K Relevant Chunks --> Prompt + Context Injection --> Local Hugging Face LLM --> Final Medical Answer
 
 ## **Key Features**
 
