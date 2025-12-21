@@ -1,7 +1,9 @@
-# Medical Chatbot (RAG-based)
+# Medical Chatbot using Retrieval-Augmented Generation (RAG)  
+### Local LLM • Pinecone • Docker • AWS EC2/ECR • CI/CD with GitHub Actions
 
-**Author:** Ramkrishna Rathore  
-**Email:** ramkrishna.ds.iitkgp@gmail.com  
+
+**Author  :** Ramkrishna Rathore  
+**Email   :** ramkrishna.ds.iitkgp@gmail.com  
 **LinkedIn:** https://www.linkedin.com/in/ramkrishna-rathore-1a843b22a/
 
 ---
@@ -22,19 +24,7 @@ This project addresses the problem by building a **document-grounded medical cha
 
 ---
 
-## How to Run Locally
 
-### STEP 01 – Clone the repository
-```bash
-git clone <repository-url>
-cd Medical-Chatbot
-
-### STEP 02 -
-conda create -n medibot python=3.10 -y
-conda activate medibot
-
-### STEP 03 -
-pip install -r requirements.txt
 
 Tech Stack Used -
 -Python
@@ -56,8 +46,12 @@ Tech Stack Used -
 7.A local Hugging Face LLM generates a grounded medical response.
 8.Flask serves the chatbot through a web interface.
 
+## Live Demo
+The application is deployed on AWS EC2 and is publicly accessible:
+🔗 **http://3.90.27.55:8080**
+> Note: The application may be temporarily unavailable if the EC2 instance is stopped.
 
-ARCHITECTURE DIAGRAM -
+## ARCHITECTURE DIAGRAM 
 
 User Query
    ↓
@@ -84,4 +78,10 @@ Final Medical Answer
 - Dockerized application
 - Automated CI/CD using GitHub Actions
 - Secure secret management using environment variables
+
+
+
+
+
+
 
