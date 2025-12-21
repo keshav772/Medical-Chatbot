@@ -75,7 +75,7 @@ Local Hugging Face LLM
    ↓
 Final Medical Answer
 
-## Key Features
+## ** Key Features **
 
 - Retrieval-Augmented Generation (RAG) architecture
 - Local LLM inference (no external API dependency)
