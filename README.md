@@ -75,4 +75,13 @@ Local Hugging Face LLM
    ↓
 Final Medical Answer
 
+## Key Features
+
+- Retrieval-Augmented Generation (RAG) architecture
+- Local LLM inference (no external API dependency)
+- Vector-based semantic search using Pinecone
+- Source-grounded medical responses
+- Dockerized application
+- Automated CI/CD using GitHub Actions
+- Secure secret management using environment variables
 
