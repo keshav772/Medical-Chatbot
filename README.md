@@ -2,9 +2,9 @@
 ### Local LLM • Pinecone • Docker • AWS EC2/ECR • CI/CD with GitHub Actions
 
 
-**Author  :** Ramkrishna Rathore  
-**Email   :** ramkrishna.ds.iitkgp@gmail.com  
-**LinkedIn:** https://www.linkedin.com/in/ramkrishna-rathore-1a843b22a/
+**Author  :** Keshav Agarwal
+**Email   :** 2023keshavagarwal@gmail.com  
+**LinkedIn:** https://www.linkedin.com/in/keshav-agarwal-875726297/
 
 ---
 
